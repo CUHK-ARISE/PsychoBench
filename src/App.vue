@@ -71,7 +71,7 @@ const authors = [
   { name: "Jen-tse Huang", url: "https://penguinnnnn.github.io", aff: "1,3" },
   { name: "Wenxuan Wang", url: "https://jarviswang94.github.io", aff: "1,3" },
   { name: "Eric John Li", url: "https://ej-l.github.io", aff: "1" },
-  { name: "Man Ho Lam", url: "https://donaldlamnl.github.io/DonaldLamNL", aff: "1" },
+  { name: "Man Ho Lam", url: "https://donaldlamnl.github.io/", aff: "1" },
   { name: "Shujie Ren", url: "", aff: "2" },
   { name: "Youliang Yuan", url: "https://youliangyuan.github.io", aff: "3,4" },
   { name: "Wenxiang Jiao", url: "https://wxjiao.github.io", aff: "3*" },
